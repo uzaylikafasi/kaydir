@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/tag/uzaylikafasi/kaydir?color=17130C&label=s%C3%BCr%C3%BCm" alt="Son sürüm">
-  <img src="https://img.shields.io/badge/Linux-17130C" alt="Linux">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-MIT-17130C" alt="MIT lisansı"></a>
+  <img src="https://img.shields.io/github/v/tag/uzaylikafasi/kaydir?color=FFC91F&label=s%C3%BCr%C3%BCm" alt="Son sürüm">
+  <img src="https://img.shields.io/badge/Linux-FFC91F" alt="Linux">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-MIT-FFC91F" alt="MIT lisansı"></a>
 </p>
 
 > [!IMPORTANT]

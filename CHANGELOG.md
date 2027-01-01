@@ -2,6 +2,9 @@
 
 ## [Yayınlanmadı]
 
+### Değişti
+- README'ye skill'in ne yaptığını gösteren hareketli kapak
+
 ## [0.1.0] - 2026-12-31
 
 ### Eklendi

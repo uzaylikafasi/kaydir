@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Telefon ekranında kayan videolar ve yanında başparmağını kaldıran küçük robot" width="100%">
+  <img src="docs/kapak.svg" alt="Telefonda videolar kayıyor, yanına Claude'un tek satırlık yorumları geliyor" width="100%">
 </p>
 
 <h1 align="center">Kaydır</h1>
@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/tag/uzaylikafasi/kaydir?color=E5383B&label=s%C3%BCr%C3%BCm" alt="Son sürüm">
-  <img src="https://img.shields.io/badge/Linux-E5383B" alt="Linux">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-MIT-E5383B" alt="MIT lisansı"></a>
+  <img src="https://img.shields.io/github/v/tag/uzaylikafasi/kaydir?color=17130C&label=s%C3%BCr%C3%BCm" alt="Son sürüm">
+  <img src="https://img.shields.io/badge/Linux-17130C" alt="Linux">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-MIT-17130C" alt="MIT lisansı"></a>
 </p>
 
 > [!IMPORTANT]
